@@ -1,0 +1,12 @@
+# Local compiled SQLite pack databases & release staging bundles (hosted on GitHub Releases)
+packs/**/*.db
+packs/**/*.db-wal
+packs/**/*.db-shm
+dist/
+
+# Python & OS clutter
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
