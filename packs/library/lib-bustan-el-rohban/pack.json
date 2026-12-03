@@ -1,0 +1,13 @@
+{
+  "pack_id": "lib-bustan-el-rohban",
+  "kind": "library",
+  "version": "1.0.0",
+  "release_tag": "v1.0.0",
+  "sort_order": 10,
+  "title_ar": "بستان الرهبان",
+  "title_en": "Bustan El-Rohban (Paradise of the Desert Fathers)",
+  "author_ar": "آباء البرية — تحقيق الأنبا أبيفانيوس",
+  "description_ar": "أقوال وسير آباء البرية الأوائل (طبعة دير القديس أنبا مقار) مع الفهارس والهوامش العلمية.",
+  "collection_ids": ["desert-fathers"],
+  "source_credit": "دير القديس أنبا مقار الكبير — طبعة بستان الرهبان بتحقيق مثلث الرحمات الأنبا أبيفانيوس"
+}

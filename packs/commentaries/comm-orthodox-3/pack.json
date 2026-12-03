@@ -1,0 +1,13 @@
+{
+  "pack_id": "comm-orthodox-3",
+  "kind": "commentaries",
+  "version": "1.0.0",
+  "release_tag": "v1.0.0",
+  "sort_order": 10,
+  "title_ar": "تفاسير الكتاب المقدس (٣ مفسرين)",
+  "title_en": "Orthodox Bible Commentaries (3 Commentators)",
+  "author_ar": "القمص تادرس يعقوب ملطي • القمص أنطونيوس فكري • كنيسة مارمرقس سبورتنج",
+  "description_ar": "تفاسير الكتاب المقدس الأرثوذكسية الكاملة مرتبطة بكل سفر وأصحاح وآية داخل شيهيت.",
+  "collection_ids": ["bible-study"],
+  "source_credit": "القمص تادرس يعقوب ملطي، القمص أنطونيوس فكري، وكنيسة مارمرقس الرسول بسبورتنج"
+}

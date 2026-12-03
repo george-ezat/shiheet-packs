@@ -1,0 +1,69 @@
+{
+  "manifest_version": 2,
+  "catalog_revision": "2026-12-03",
+  "catalog_url": "https://raw.githubusercontent.com/george-ezat/shiheet-packs/main/catalog.json",
+  "packs": [
+    {
+      "pack_id": "comm-orthodox-3",
+      "kind": "commentaries",
+      "filename": "comm-orthodox-3.db",
+      "required": false,
+      "version": "1.0.0",
+      "title_ar": "تفاسير الكتاب المقدس (٣ مفسرين)",
+      "title_en": "Orthodox Bible Commentaries (3 Commentators)",
+      "description_ar": "تفاسير الكتاب المقدس الأرثوذكسية الكاملة مرتبطة بكل سفر وأصحاح وآية داخل شيهيت.",
+      "size_bytes": 100597760,
+      "sha256": "95466eedd79918a9ab2a55b108febb2af58e9b56728229bf5a9db2d5e8684ec2",
+      "tables_count": 4,
+      "books_count": 0,
+      "download_url": "https://github.com/george-ezat/shiheet-packs/releases/download/v1.0.0/comm-orthodox-3.db.gz",
+      "download_size_bytes": 70380266,
+      "download_sha256": "2bb53eb2fd5a29b549755e71417885c786faf4a22c6129a67c148b17d84b3c85",
+      "cover_url": "https://raw.githubusercontent.com/george-ezat/shiheet-packs/main/packs/commentaries/comm-orthodox-3/cover.webp",
+      "collection_ids": [
+        "bible-study"
+      ]
+    },
+    {
+      "pack_id": "lib-bustan-el-rohban",
+      "kind": "library",
+      "filename": "lib-bustan-el-rohban.db",
+      "required": false,
+      "version": "1.0.0",
+      "title_ar": "بستان الرهبان",
+      "title_en": "Bustan El-Rohban (Paradise of the Desert Fathers)",
+      "description_ar": "أقوال وسير آباء البرية الأوائل (طبعة دير القديس أنبا مقار) مع الفهارس والهوامش العلمية.",
+      "size_bytes": 4009984,
+      "sha256": "591f0f271562723fbcefc95fa529078d0d0a4456bd79d4362a25a07b69883ed6",
+      "tables_count": 4,
+      "books_count": 1,
+      "download_url": "https://github.com/george-ezat/shiheet-packs/releases/download/v1.0.0/lib-bustan-el-rohban.db.gz",
+      "download_size_bytes": 661386,
+      "download_sha256": "22c41ed77848676bd8a22def15d9731fa0ea5e51c0d78e16f86ae9656009c6ad",
+      "cover_url": "https://raw.githubusercontent.com/george-ezat/shiheet-packs/main/packs/library/lib-bustan-el-rohban/cover.webp",
+      "collection_ids": [
+        "desert-fathers"
+      ]
+    }
+  ],
+  "collections": [
+    {
+      "collection_id": "desert-fathers",
+      "title_ar": "آباء البرية والنسكيات",
+      "title_en": "Desert Fathers & Monasticism",
+      "description_ar": "أقوال وسير آباء برية شيهيت والبرية القبطية.",
+      "pack_ids": [
+        "lib-bustan-el-rohban"
+      ]
+    },
+    {
+      "collection_id": "bible-study",
+      "title_ar": "الدراسات والتفاسير الكتابية",
+      "title_en": "Biblical Studies & Commentaries",
+      "description_ar": "تفاسير الكتاب المقدس الأرثوذكسية المرتبطة بكل آية وأصحاح.",
+      "pack_ids": [
+        "comm-orthodox-3"
+      ]
+    }
+  ]
+}

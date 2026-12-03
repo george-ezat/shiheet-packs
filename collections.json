@@ -1,0 +1,36 @@
+{
+  "catalog_version": 2,
+  "raw_base_url": "https://raw.githubusercontent.com/george-ezat/shiheet-packs/main",
+  "releases_base_url": "https://github.com/george-ezat/shiheet-packs/releases/download",
+  "catalog_url": "https://raw.githubusercontent.com/george-ezat/shiheet-packs/main/catalog.json",
+  "collections": [
+    {
+      "collection_id": "desert-fathers",
+      "title_ar": "آباء البرية والنسكيات",
+      "title_en": "Desert Fathers & Monasticism",
+      "description_ar": "أقوال وسير آباء برية شيهيت والبرية القبطية.",
+      "sort_order": 10
+    },
+    {
+      "collection_id": "alexandrian-fathers",
+      "title_ar": "آباء مدرسة الإسكندرية",
+      "title_en": "Alexandrian Church Fathers",
+      "description_ar": "كتابات القديس أثناسيوس الرسولي والقديس كيرلس الكبير والآباء السكندريين.",
+      "sort_order": 20
+    },
+    {
+      "collection_id": "patristic-homilies",
+      "title_ar": "عظات وتأملات الآباء",
+      "title_en": "Patristic Homilies & Treatises",
+      "description_ar": "عظات ومقالات آباء الكنيسة الجامعة.",
+      "sort_order": 30
+    },
+    {
+      "collection_id": "bible-study",
+      "title_ar": "الدراسات والتفاسير الكتابية",
+      "title_en": "Biblical Studies & Commentaries",
+      "description_ar": "تفاسير الكتاب المقدس الأرثوذكسية المرتبطة بكل آية وأصحاح.",
+      "sort_order": 40
+    }
+  ]
+}
