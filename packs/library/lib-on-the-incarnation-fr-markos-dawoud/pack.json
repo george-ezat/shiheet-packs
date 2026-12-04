@@ -1,0 +1,16 @@
+{
+  "pack_id": "lib-on-the-incarnation-fr-markos-dawoud",
+  "kind": "library",
+  "version": "1.0.0",
+  "release_tag": "v1.0.0",
+  "sort_order": 20,
+  "title_ar": "تجسد الكلمة للقديس أثناسيوس الرسولي — ترجمة القمص مرقس داود",
+  "title_en": "On the Incarnation (Fr. Markos Dawoud translation)",
+  "author_ar": "القديس أثناسيوس الرسولي — ترجمة القمص مرقس داود",
+  "description_ar": "رسالة القديس أثناسيوس الرسولي في تجسد الكلمة، بالنص العربي المترجم بقلم القمص مرقس داود.",
+  "collection_ids": [
+    "alexandrian-fathers",
+    "patristic-homilies"
+  ],
+  "source_credit": "كتاب تجسد الكلمة للقديس أثناسيوس الرسولي، ترجمة القمص مرقس داود"
+}

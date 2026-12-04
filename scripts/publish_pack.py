@@ -6,7 +6,7 @@ Examples:
   python3 scripts/publish_pack.py --all --tag v1.0.0
 
   # Later, publish ONLY one new book without touching existing packs:
-  python3 scripts/publish_pack.py lib-on-the-incarnation
+  python3 scripts/publish_pack.py lib-on-the-incarnation-fr-markos-dawoud
 
   # After dropping/updating cover.webp files, refresh cover_url & metadata without re-compressing DBs:
   python3 scripts/publish_pack.py --refresh-metadata

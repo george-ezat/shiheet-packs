@@ -1,6 +1,6 @@
 {
   "manifest_version": 2,
-  "catalog_revision": "2026-12-03",
+  "catalog_revision": "2026-12-04",
   "catalog_url": "https://raw.githubusercontent.com/george-ezat/shiheet-packs/main/catalog.json",
   "packs": [
     {
@@ -44,6 +44,28 @@
       "collection_ids": [
         "desert-fathers"
       ]
+    },
+    {
+      "pack_id": "lib-on-the-incarnation-fr-markos-dawoud",
+      "kind": "library",
+      "filename": "lib-on-the-incarnation-fr-markos-dawoud.db",
+      "required": false,
+      "version": "1.0.0",
+      "title_ar": "تجسد الكلمة للقديس أثناسيوس الرسولي — ترجمة القمص مرقس داود",
+      "title_en": "On the Incarnation (Fr. Markos Dawoud translation)",
+      "description_ar": "رسالة القديس أثناسيوس الرسولي في تجسد الكلمة، بالنص العربي المترجم بقلم القمص مرقس داود.",
+      "size_bytes": 1257472,
+      "sha256": "2702aec5832b16506f9fe44a84bd58e08927beae242d370a23a179d11166e5a3",
+      "tables_count": 4,
+      "books_count": 1,
+      "download_url": "https://github.com/george-ezat/shiheet-packs/releases/download/v1.0.0/lib-on-the-incarnation-fr-markos-dawoud.db.gz",
+      "download_size_bytes": 146243,
+      "download_sha256": "a1cdd12da88709a45817cef3f139158557b948e3fa3c0d40c17edf502554994b",
+      "cover_url": "https://raw.githubusercontent.com/george-ezat/shiheet-packs/main/packs/library/lib-on-the-incarnation-fr-markos-dawoud/cover.webp",
+      "collection_ids": [
+        "alexandrian-fathers",
+        "patristic-homilies"
+      ]
     }
   ],
   "collections": [
@@ -54,6 +76,24 @@
       "description_ar": "أقوال وسير آباء برية شيهيت والبرية القبطية.",
       "pack_ids": [
         "lib-bustan-el-rohban"
+      ]
+    },
+    {
+      "collection_id": "alexandrian-fathers",
+      "title_ar": "آباء مدرسة الإسكندرية",
+      "title_en": "Alexandrian Church Fathers",
+      "description_ar": "كتابات القديس أثناسيوس الرسولي والقديس كيرلس الكبير والآباء السكندريين.",
+      "pack_ids": [
+        "lib-on-the-incarnation-fr-markos-dawoud"
+      ]
+    },
+    {
+      "collection_id": "patristic-homilies",
+      "title_ar": "عظات وتأملات الآباء",
+      "title_en": "Patristic Homilies & Treatises",
+      "description_ar": "عظات ومقالات آباء الكنيسة الجامعة.",
+      "pack_ids": [
+        "lib-on-the-incarnation-fr-markos-dawoud"
       ]
     },
     {
