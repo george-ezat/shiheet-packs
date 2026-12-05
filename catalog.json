@@ -1,6 +1,6 @@
 {
   "manifest_version": 2,
-  "catalog_revision": "2026-12-04",
+  "catalog_revision": "2026-12-05",
   "catalog_url": "https://raw.githubusercontent.com/george-ezat/shiheet-packs/main/catalog.json",
   "packs": [
     {
@@ -54,14 +54,36 @@
       "title_ar": "تجسد الكلمة للقديس أثناسيوس الرسولي — ترجمة القمص مرقس داود",
       "title_en": "On the Incarnation (Fr. Markos Dawoud translation)",
       "description_ar": "رسالة القديس أثناسيوس الرسولي في تجسد الكلمة، بالنص العربي المترجم بقلم القمص مرقس داود.",
-      "size_bytes": 1257472,
-      "sha256": "2702aec5832b16506f9fe44a84bd58e08927beae242d370a23a179d11166e5a3",
+      "size_bytes": 1294336,
+      "sha256": "e46b0f9bad98be463756f905bc9452975d23a50c2b30a925907cb4601b4b51bd",
       "tables_count": 4,
       "books_count": 1,
       "download_url": "https://github.com/george-ezat/shiheet-packs/releases/download/v1.0.0/lib-on-the-incarnation-fr-markos-dawoud.db.gz",
-      "download_size_bytes": 146243,
-      "download_sha256": "a1cdd12da88709a45817cef3f139158557b948e3fa3c0d40c17edf502554994b",
+      "download_size_bytes": 141664,
+      "download_sha256": "acee91264b278bdcfc30c2c1d0c470a176760398d6d63430bac46026b1357347",
       "cover_url": "https://raw.githubusercontent.com/george-ezat/shiheet-packs/main/packs/library/lib-on-the-incarnation-fr-markos-dawoud/cover.webp",
+      "collection_ids": [
+        "alexandrian-fathers",
+        "patristic-homilies"
+      ]
+    },
+    {
+      "pack_id": "lib-on-the-incarnation-st-anthony",
+      "kind": "library",
+      "filename": "lib-on-the-incarnation-st-anthony.db",
+      "required": false,
+      "version": "1.0.0",
+      "title_ar": "تجسد الكلمة للقديس أثناسيوس الرسولي — طبعة مؤسسة القديس أنطونيوس",
+      "title_en": "On the Incarnation (St. Anthony Patristic Studies edition)",
+      "description_ar": "ترجمة عربية عن اليونانية لرسالة القديس أثناسيوس في تجسد الكلمة، أعدّها الدكتور جوزيف بمشاركة الدكتور نصحي عبد الشهيد في ترجمة النصف الثاني. تضم الطبعة تقديم الناشر ومقدمة المترجم والنص حتى الفصل السابع والخمسين؛ ولا تشمل فهارس الملحق.",
+      "size_bytes": 1712128,
+      "sha256": "9c50c0179cff500680c6cdaafa428de70dd5d2e4d73b1353d36d334ecd01a588",
+      "tables_count": 4,
+      "books_count": 1,
+      "download_url": "https://github.com/george-ezat/shiheet-packs/releases/download/v1.0.0/lib-on-the-incarnation-st-anthony.db.gz",
+      "download_size_bytes": 202932,
+      "download_sha256": "11c5e3eec9d5d075f34b1d664e3a795b809b9439fafc86646aeb00b7ae57efaf",
+      "cover_url": "https://raw.githubusercontent.com/george-ezat/shiheet-packs/main/packs/library/lib-on-the-incarnation-st-anthony/cover.webp",
       "collection_ids": [
         "alexandrian-fathers",
         "patristic-homilies"
@@ -84,7 +106,8 @@
       "title_en": "Alexandrian Church Fathers",
       "description_ar": "كتابات القديس أثناسيوس الرسولي والقديس كيرلس الكبير والآباء السكندريين.",
       "pack_ids": [
-        "lib-on-the-incarnation-fr-markos-dawoud"
+        "lib-on-the-incarnation-fr-markos-dawoud",
+        "lib-on-the-incarnation-st-anthony"
       ]
     },
     {
@@ -93,7 +116,8 @@
       "title_en": "Patristic Homilies & Treatises",
       "description_ar": "عظات ومقالات آباء الكنيسة الجامعة.",
       "pack_ids": [
-        "lib-on-the-incarnation-fr-markos-dawoud"
+        "lib-on-the-incarnation-fr-markos-dawoud",
+        "lib-on-the-incarnation-st-anthony"
       ]
     },
     {
